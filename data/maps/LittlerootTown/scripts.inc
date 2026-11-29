@@ -2057,6 +2057,34 @@ LittlerootTown_EventScript_GiveDexNav::
 	return
 
 
+LittlerootTown_EventScript_DummyBattle1::
+# 1035 "data/maps/LittlerootTown/scripts.pory"
+	trainerbattle_single TRAINER_DUMMY1, Dummy1Intro, Dummy1Outro
+# 1036 "data/maps/LittlerootTown/scripts.pory"
+	lock
+# 1037 "data/maps/LittlerootTown/scripts.pory"
+	msgbox LittlerootTown_EventScript_DummyBattle1_Text_0, MSGBOX_NPC
+# 1038 "data/maps/LittlerootTown/scripts.pory"
+	waitmessage
+# 1039 "data/maps/LittlerootTown/scripts.pory"
+	release
+	end
+
+
+LittlerootTown_EventScript_DummyBattle2::
+# 1052 "data/maps/LittlerootTown/scripts.pory"
+	trainerbattle_double TRAINER_DUMMY2, Dummy2Intro, Dummy2Outro, Dummy2Need2Poke
+# 1053 "data/maps/LittlerootTown/scripts.pory"
+	lock
+# 1054 "data/maps/LittlerootTown/scripts.pory"
+	msgbox LittlerootTown_EventScript_DummyBattle2_Text_0, MSGBOX_NPC
+# 1055 "data/maps/LittlerootTown/scripts.pory"
+	waitmessage
+# 1056 "data/maps/LittlerootTown/scripts.pory"
+	release
+	end
+
+
 # 1029 "data/maps/LittlerootTown/scripts.pory"
 LittlerootTown_EventScript_GiveDexNav_Movement_0:
 # 1029 "data/maps/LittlerootTown/scripts.pory"
@@ -2074,3 +2102,32 @@ LittlerootTown_EventScript_GiveDexNav_Text_1:
 LittlerootTown_EventScript_GiveDexNav_Text_2:
 # 1027 "data/maps/LittlerootTown/scripts.pory"
 	.string "Hope you'll enjoy!$"
+
+LittlerootTown_EventScript_DummyBattle1_Text_0:
+# 1037 "data/maps/LittlerootTown/scripts.pory"
+	.string "That was a great fight!$"
+
+LittlerootTown_EventScript_DummyBattle2_Text_0:
+# 1054 "data/maps/LittlerootTown/scripts.pory"
+	.string "I hope we'll fight again!$"
+
+Dummy1Intro::
+# 1043 "data/maps/LittlerootTown/scripts.pory"
+	.string "Let's fight!$"
+
+Dummy1Outro::
+# 1047 "data/maps/LittlerootTown/scripts.pory"
+	.string "You fought well!$"
+
+Dummy2Intro::
+# 1060 "data/maps/LittlerootTown/scripts.pory"
+	.string "Let's battle!$"
+
+Dummy2Outro::
+# 1064 "data/maps/LittlerootTown/scripts.pory"
+	.string "You did great!$"
+
+Dummy2Need2Poke::
+# 1068 "data/maps/LittlerootTown/scripts.pory"
+	.string "You need at least 2 Pokemon in your\n"
+	.string "party to battle me.$"

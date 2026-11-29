@@ -1030,3 +1030,42 @@ script LittlerootTown_EventScript_GiveDexNav{
 	waitmovement
     releaseall
 }
+
+script LittlerootTown_EventScript_DummyBattle1{
+	trainerbattle_single(TRAINER_DUMMY1, Dummy1Intro, Dummy1Outro)
+	lock
+	msgbox("That was a great fight!", MSGBOX_NPC)
+	waitmessage
+	release
+	end
+}
+
+text Dummy1Intro{
+	"Let's fight!"
+}
+
+text Dummy1Outro{
+	"You fought well!"
+}
+
+script LittlerootTown_EventScript_DummyBattle2{
+	trainerbattle_double(TRAINER_DUMMY2, Dummy2Intro, Dummy2Outro, Dummy2Need2Poke)
+	lock
+	msgbox("I hope we'll fight again!", MSGBOX_NPC)
+	waitmessage
+	release
+	end
+}
+
+text Dummy2Intro{
+	"Let's battle!"
+}
+
+text Dummy2Outro{
+	"You did great!"
+}
+
+text Dummy2Need2Poke{
+	"You need at least 2 Pokemon in your\n"
+	"party to battle me."
+}
