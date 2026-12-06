@@ -383,7 +383,7 @@ gSongTable::
 	song mus_route122, MUSIC_PLAYER_BGM, 0
 	song mus_oceanic_museum, MUSIC_PLAYER_BGM, 0
 	song mus_evolution_intro, MUSIC_PLAYER_SE2, 2
-	song mus_evolution, MUSIC_PLAYER_BGM, 0
+	song mus_evolution, MUSIC_PLAYER_SE2, 2
 	song mus_move_deleted, MUSIC_PLAYER_SE2, 2
 	song mus_encounter_girl, MUSIC_PLAYER_BGM, 0
 	song mus_encounter_male, MUSIC_PLAYER_BGM, 0
