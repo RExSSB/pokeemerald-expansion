@@ -1,6 +1,6 @@
 ENTRY(Start)
 
-gNumMusicPlayers = 5;
+gNumMusicPlayers = 4;
 gMaxLines = 0;
 gInitialMainCB2 = CB2_TestRunner;
 

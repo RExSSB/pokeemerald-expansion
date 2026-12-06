@@ -871,7 +871,7 @@ static void Task_EvolutionScene(u8 taskId)
         {
             if (!(gTasks[taskId].tBits & TASK_BIT_LEARN_MOVE))
             {
-                m4aMPlayStop(&gMPlayInfo_Evolution);
+                m4aMPlayStop(&gMPlayInfo_SE2);
                 if (gMain.inBattle && gBattleOutcome == 0) // If battle is still ongoing, replay battle music
                 {
                     m4aMPlayContinue(&gMPlayInfo_BGM);
